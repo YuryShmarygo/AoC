@@ -3,6 +3,7 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Day01/Day01.vcxproj" />
-  <Project Path="Day02/Day02.vcxproj" />
+  <Project Path="Day01/Day01.vcxproj" Id="d0084167-9681-4b93-a094-341f7b4d08d3" />
+  <Project Path="Day02/Day02.vcxproj" Id="defe8efe-d338-4313-a27e-d18f86f14d59" />
+  <Project Path="Day03/Day03.vcxproj" Id="99486abf-4c3c-4ead-a178-1260c10f9754" />
 </Solution>
